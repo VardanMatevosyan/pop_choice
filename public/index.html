@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PopChoice</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+<main id="app">
+    <header class="header">
+        <div class="logo-icon">🍿</div>
+        <h1 class="logo-title">PopChoice</h1>
+    </header>
+
+    <!-- Экран 1: Вопросы -->
+    <form id="quiz-form" class="form-container">
+        <div class="input-group">
+            <label for="fav-movie">What’s your favorite movie and why?</label>
+            <textarea
+                    id="fav-movie"
+                    placeholder="The Shawshank Redemption&#10;Because it taught me to never give up hope no matter how hard life gets"
+                    required
+            ></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="era">Are you in the mood for something new or a classic?</label>
+            <textarea
+                    id="era"
+                    placeholder="I want to watch movies that were released after 1990"
+                    required
+            ></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="vibe">Do you wanna have fun or do you want something serious?</label>
+            <textarea
+                    id="vibe"
+                    placeholder="I want to watch something stupid and fun"
+                    required
+            ></textarea>
+        </div>
+
+        <button type="submit" id="submit-btn" class="btn-primary">Let's Go</button>
+    </form>
+
+    <!-- Экран 2: Результат от ИИ -->
+    <div id="result-view" class="result-container hidden">
+        <h2 id="movie-title" class="movie-title"></h2>
+        <p id="movie-desc" class="movie-description"></p>
+        <button id="reset-btn" class="btn-primary">Go Again</button>
+    </div>
+</main>
+
+<script type="module" src="index.js"></script>
+</body>
+</html>

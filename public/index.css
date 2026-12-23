@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000C36;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#app {
+    width: 100%;
+    max-width: 390px;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Шапка с логотипом */
+.header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.logo-icon {
+    font-size: 64px;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.logo-title {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    letter-spacing: 0.5px;
+}
+
+/* Форма (Экран 1) */
+.form-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 15px;
+    line-height: 1.3;
+    color: #E2E8F0;
+}
+
+.input-group textarea {
+    width: 100%;
+    height: 76px;
+    background-color: #3B4877;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+}
+
+.input-group textarea::placeholder {
+    color: #8E9AC2;
+}
+
+.input-group textarea:focus {
+    box-shadow: 0 0 0 2px #51E08A;
+}
+
+/* Экран результата (Экран 2) */
+.result-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.movie-title {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.movie-description {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #E2E8F0;
+}
+
+/* Главная кнопка */
+.btn-primary {
+    width: 100%;
+    background-color: #51E08A;
+    color: #000C36;
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.92;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+.hidden {
+    display: none;
+}

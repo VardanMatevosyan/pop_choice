@@ -1,0 +1,33 @@
+{
+  "name": "popchoice",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Movie recommendations using OpenAI embeddings and local Supabase PostgreSQL with pgvector",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:status": "supabase status",
+    "db:reset": "supabase db reset",
+    "db:migrate": "supabase migration up",
+    "movies:ingest": "node scripts/ingest-movies.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "franc": "^6.2.0",
+    "helmet": "^8.1.0",
+    "openai": "^4.104.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "supabase": "^2.34.3"
+  }
+}
