@@ -76,6 +76,10 @@ The default Supabase CLI configuration uses:
 | Supabase UI | http://localhost:8000 |
 
 
+Access the Supabase UI dashboard at <http://localhost:8000> to view the `popchoice.movies` table and its embedding vectors.
+Use DASHBOARD_USERNAME and DASHBOARD_PASSWORD from `.env` copied from downloaded folder that contains all docker file for local running to log in.
+
+
 
 ## How recommendations work
 
